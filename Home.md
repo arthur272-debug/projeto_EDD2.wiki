@@ -1,6 +1,6 @@
 # Informações do Projeto
 
-### Objeto do Trabalho:
+### Objetivo do Trabalho:
 
 ### Escopo:
 
